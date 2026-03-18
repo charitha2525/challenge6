@@ -1,0 +1,44 @@
+ test case 1: 
+enter the size of the list 7
+enter the score 50 
+enter the score100
+enter the score200
+enter the score300
+enter the score400
+enter the score500
+enter the score600
+normal: [50, 100, 200, 300, 400, 500]
+large: [600]
+high_risk: []
+invalid: []
+total transaction value :2150
+number of transaction :7
+Moderate Risk
+test case 2:
+enter the size of the list 6
+enter the score2500
+enter the score3000
+enter the score5000
+enter the score-50
+enter the score20
+enter the score100
+normal: [20, 100]
+large: []
+high_risk: [2500, 3000, 5000]
+invalid: [-50]
+total transaction value :10620
+number of transaction :6
+High Risk
+test case 3:
+enter the size of the list4
+enter the score600
+enter the score900
+enter the score-100
+enter the score700
+normal: []
+large: [600, 900, 700]
+high_risk: []
+invalid: [-100]
+total transaction value :2200
+number of transaction :4
+Low Risk
